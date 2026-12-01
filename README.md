@@ -13,7 +13,7 @@ Adjustable Movement: Change the angle difference between frames to control the s
 
 Flipbook Animation: Displays generated images sequentially to create the appearance of continuous movement.
 
-Image Storage: Automatically creates a folder named stickmotion_runs and saves the generated PNG images inside it.
+Image Storage: Automatically creates a folder named stickmanwoohoo_frames and saves the generated PNG images inside it.
 
 Generation Statistics: Displays the number of frames generated and the time taken to generate them.
 
@@ -38,7 +38,7 @@ Installation:
 
 Clone this repository:
 
-git clone https://github.com/YOUR-USERNAME/stickmotion.git
+git clone https://github.com/YOUR-USERNAME/WooHoo.git
 
 Navigate to the project folder:
 
